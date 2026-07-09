@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "phonepe.base.url",
+  "type": "java.lang.String",
+  "description": "A description for 'phonepe.base.url'"
+}]}
